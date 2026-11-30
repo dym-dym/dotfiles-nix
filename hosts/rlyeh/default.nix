@@ -14,7 +14,7 @@
   config = {
     bluetooth.enable = true;
     hostname = "rlyeh";
-    timezone = "Europe/Paris";
+    timezone = "Europe/London";
     secureBoot.enable = true;
     fingerprint-reader.enable = true;
     greeter = "sddm";
