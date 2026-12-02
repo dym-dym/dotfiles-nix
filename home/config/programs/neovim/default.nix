@@ -1,6 +1,8 @@
 {
   lib,
   config,
+  inputs,
+  pkgs,
   ...
 }: {
   options = {
@@ -8,6 +10,12 @@
   };
 
   config = lib.mkIf config.neovim.enable {
+
+    home.packages = [
+      inputs.nixpkgs-unstable.legacyPackages.${pkgs.system}
+        .ocamlPackages.lambdapi
+    ];
+
     programs.nixvim = {
       enable = true;
 

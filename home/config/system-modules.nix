@@ -11,5 +11,5 @@
   ];
 
   sddm.enable = true;
-  zotero.enable = true;
+  zotero.enable = false;
 }

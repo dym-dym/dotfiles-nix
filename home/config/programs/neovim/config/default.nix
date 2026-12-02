@@ -24,6 +24,7 @@
     ./lsp/none-ls.nix
     ./lsp/vimtex.nix
     ./lsp/lean.nix
+    ./lsp/lambdapi.nix
     ./smartcolumn.nix
   ];
 }
