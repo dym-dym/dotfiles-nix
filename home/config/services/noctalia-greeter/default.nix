@@ -4,11 +4,10 @@
   pkgs,
   ...
 }: {
-  config = lib.mkIf (config.greeter == "noctalia"){
-
+  config = lib.mkIf (config.greeter == "noctalia") {
     services.displayManager.noctalia-greeter = {
       enable = true;
-      passwordless-sync-users = [ "dymdym" ];
+      passwordless-sync-users = ["dymdym"];
       settings = {
         cursor = {
           theme = "Bibata-Modern-Ice";

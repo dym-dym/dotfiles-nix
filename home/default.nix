@@ -26,7 +26,7 @@
     # want to update the value, then make sure to first check the Home Manager
     # release notes.
 
-    stateVersion = "26.05";
+    stateVersion = "26.11";
 
     file = {
       ".XCompose".text = ''
@@ -48,7 +48,7 @@
       exec = "signal-desktop --ozone-platform=x11";
       icon = "signal-desktop";
       terminal = false;
-      categories = [ "Network" "InstantMessaging" ];
+      categories = ["Network" "InstantMessaging"];
     };
     # discord = {
     #   name = "Discord";

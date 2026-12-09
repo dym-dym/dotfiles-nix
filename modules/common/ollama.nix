@@ -1,6 +1,9 @@
-{ config, pkgs, lib, ... }:
-
 {
+  config,
+  pkgs,
+  lib,
+  ...
+}: {
   config = lib.mkIf config.localLLM.enable {
     services.ollama = {
       enable = true;

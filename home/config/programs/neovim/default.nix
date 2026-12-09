@@ -10,7 +10,6 @@
   };
 
   config = lib.mkIf config.neovim.enable {
-
     home.packages = [
       inputs.nixpkgs-unstable.legacyPackages.${pkgs.system}
         .ocamlPackages.lambdapi

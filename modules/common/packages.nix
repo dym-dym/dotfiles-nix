@@ -75,7 +75,7 @@
       inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
 
       # VPN
-      proton-vpn
+      # proton-vpn
 
       gnome-keyring
       inputs.zen-browser.packages."${stdenv.hostPlatform.system}".default
@@ -94,8 +94,8 @@
         ]
       else []
     )
-    # ++ (with pkgs-unstable; [
-    #   # linuxPackages.nvidia_x11_beta
-    # ])
-    ;
+    ++ (with pkgs-unstable; [
+      proton-vpn
+      # linuxPackages.nvidia_x11_beta
+    ]);
 }

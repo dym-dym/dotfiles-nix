@@ -1,6 +1,4 @@
-{ lib, ... }:
-
-{
+{lib, ...}: {
   extraConfigLua = lib.mkAfter ''
     vim.filetype.add({
       extension = {

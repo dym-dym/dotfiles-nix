@@ -37,7 +37,7 @@
           gnumake
           bat
           gimp
-          zoom
+          # zoom
           xautoclick
 
           qmk

@@ -2,15 +2,15 @@
   description = "Dymdym's dotfiles";
 
   inputs = {
-    nixpkgs.url = "nixpkgs/nixos-26.05";
+    nixpkgs.url = "nixpkgs/nixos-26.11";
     nixpkgs-unstable.url = "nixpkgs/nixos-unstable";
 
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
 
-    stylix.url = "github:danth/stylix/release-26.05";
+    stylix.url = "github:danth/stylix/release-26.11";
 
     zen-browser.url = "github:0xc000022070/zen-browser-flake";
 
@@ -28,7 +28,7 @@
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
 
-    nixvim.url = "github:nix-community/nixvim/nixos-26.05";
+    nixvim.url = "github:nix-community/nixvim/nixos-26.11";
 
     preservation.url = "github:nix-community/preservation";
     disko = {
@@ -82,7 +82,7 @@
           home-manager.nixosModules.home-manager
           {
             home-manager = {
-              useGlobalPkgs = true;
+              useGlobalPkgs = false;
               useUserPackages = true;
               users.dymdym = import ./home;
 
@@ -127,7 +127,7 @@
           home-manager.nixosModules.home-manager
           {
             home-manager = {
-              useGlobalPkgs = true;
+              useGlobalPkgs = false;
               useUserPackages = true;
               users.dymdym = import ./home;
 
@@ -144,7 +144,6 @@
               ];
             };
           }
-
         ];
       };
 
@@ -174,7 +173,7 @@
           home-manager.nixosModules.home-manager
           {
             home-manager = {
-              useGlobalPkgs = true;
+              useGlobalPkgs = false;
               useUserPackages = true;
               users.dymdym = import ./home;
 
@@ -188,7 +187,7 @@
                 inputs.noctalia.homeModules.default
                 inputs.nixvim.homeModules.nixvim
                 inputs.hermes-agent.homeManagerModules.default
-              ];            
+              ];
             };
           }
         ];
@@ -224,7 +223,7 @@
           home-manager.nixosModules.home-manager
           {
             home-manager = {
-              useGlobalPkgs = true;
+              useGlobalPkgs = false;
               useUserPackages = true;
               users.dymdym = import ./home;
 
@@ -238,7 +237,8 @@
                 inputs.noctalia.homeModules.default
                 inputs.nixvim.homeModules.nixvim
                 inputs.hermes-agent.homeManagerModules.default
-              ];            };
+              ];
+            };
           }
         ];
       };

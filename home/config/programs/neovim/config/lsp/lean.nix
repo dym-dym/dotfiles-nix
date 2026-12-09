@@ -1,4 +1,3 @@
-{ pkgs, ... } :
-{
+{pkgs, ...}: {
   plugins.lean.enable = true;
 }

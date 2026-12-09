@@ -1,5 +1,4 @@
-{pkgs, ...}:
-{
+{pkgs, ...}: {
   home = {
     packages = with pkgs; [
       atuin
@@ -12,12 +11,11 @@
       ueberzugpp
       ffmpegthumbnailer
       unar
-      coq
+      rocq-core
       # coqPackages.coq-lsp
       neovim-remote
-      gcr
+      # gcr
       seahorse
-      obsidian
     ];
   };
 

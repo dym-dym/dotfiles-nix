@@ -18,7 +18,7 @@
     nvidia.enable = lib.mkOption {
       type = lib.types.bool;
       default = false;
-  };
+    };
 
     extraBootEntries = lib.mkOption {
       type = lib.types.str;
@@ -64,6 +64,5 @@
       type = lib.types.bool;
       default = false;
     };
-
   };
 }

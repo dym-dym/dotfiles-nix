@@ -8,7 +8,7 @@
         ruff.enable = true;
 
         # LaTeX config
-        ltex.enable = true; # autocorrect
+        ltex.enable = false; # autocorrect
 
         # Packages is set to null to rely on the system wide installed packages
         # this is done to avoid conflicts with the nixpkgs versions.
@@ -22,8 +22,6 @@
 
         agda_ls.enable = true;
         agda_ls.package = null;
-        
-
       };
 
       keymaps.lspBuf = {

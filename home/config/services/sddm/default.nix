@@ -21,7 +21,7 @@ in {
     ];
 
     services = {
-      xserver = { 
+      xserver = {
         enable = true;
         displayManager.setupCommands = ''
           /run/current-system/sw/bin/xrandr --output DP-1 --primary
@@ -59,10 +59,7 @@ in {
         enableHidpi = true;
 
         autoNumlock = true;
-
       };
-
     };
-
   };
 }

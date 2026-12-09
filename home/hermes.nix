@@ -1,14 +1,17 @@
-{ config, lib, osConfig, secrets, ... }:
-
 {
+  config,
+  lib,
+  osConfig,
+  secrets,
+  ...
+}: {
   config = lib.mkIf osConfig.localLLM.enable {
     programs.hermes-agent = {
       enable = true;
       desktop.enable = true;
     };
-    
-    home.sessionVariables.HERMES_HOME =
-      "${config.home.homeDirectory}/.hermes";
+
+    home.sessionVariables.HERMES_HOME = "${config.home.homeDirectory}/.hermes";
 
     services.hermes-agent = {
       enable = true;
@@ -23,7 +26,6 @@
         };
       };
 
-
       gateway.enable = true;
 
       environment = {
@@ -31,8 +33,6 @@
         TELEGRAM_ALLOWED_USERS = secrets.hermes.telegram.user_id;
         TELEGRAM_HOME_CHANNEL = secrets.hermes.telegram.user_id;
       };
-
-
     };
   };
 }
