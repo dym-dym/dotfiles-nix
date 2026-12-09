@@ -137,6 +137,13 @@
           key = "<leader>gg";
           action = "<CMD>LazyGit<CR>";
         }
+
+        # Stop search highlight
+        {
+          mode = "n";
+          key = "<leader><space>";
+          action = "<CMD>nohlsearch<CR>";
+        }
       ];
     };
   };
