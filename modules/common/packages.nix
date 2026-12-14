@@ -91,6 +91,7 @@
           protonup-ng
           mangohud
           gamemode
+          deadlock-mod-manager
         ]
       else []
     )
