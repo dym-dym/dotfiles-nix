@@ -59,7 +59,6 @@
 
       # Misc
       thunderbird
-      discord
       simple-scan
       libreoffice
       kanata
@@ -83,6 +82,8 @@
       wireplumber
 
       opencode
+      discord
+      vesktop
     ])
     ++ (
       if config.gaming.enable
